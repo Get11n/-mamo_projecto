@@ -11,6 +11,7 @@
 Открываем PowerShell в папке с `run.py` и выполняем команды по очереди.
 
 ```powershell
+git clone https://github.com/Get11n/-mamo_projecto.git
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe run.py
